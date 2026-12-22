@@ -1,0 +1,65 @@
+{
+  "schema": "storm-dense-grid-parts-v1",
+  "header": [
+    "batch",
+    "biopsy",
+    "category",
+    "group",
+    "n_loci",
+    "n_molecules",
+    "tumor_fraction",
+    "n_draws",
+    "seed",
+    "p_detected_or",
+    "p_sum_detect",
+    "p_count_detect",
+    "p_rate_only",
+    "p_both_detected",
+    "p_sum_only",
+    "p_sum_detect_r2",
+    "p_count_detect_r2",
+    "p_classified_msih",
+    "p_classified_mss",
+    "p_unclassified",
+    "p_unclassified_or",
+    "share_q_defined",
+    "p_name",
+    "p_name_float32",
+    "q_median",
+    "z_sum_median",
+    "z_q_median_detected",
+    "native_cell_fraction",
+    "reference_q_used",
+    "elapsed_seconds",
+    "peak_rss_kib",
+    "cell_id"
+  ],
+  "rows": 861530,
+  "logical_sha256": "c38e039e9ac0197b780ed8a0283ed72380febd23b9990a88fe6b0b35d8d8e424",
+  "parts": [
+    {
+      "path": "dilution_grid_dense_cells.part-0001.csv.gz",
+      "sha256": "eb78ea9ee6e5d36113e5c908376ead8ab284acf9b221aa7f3b06bef652437d53",
+      "bytes": 29374958,
+      "rows": 313846,
+      "uncompressed_bytes": 86495717,
+      "uncompressed_sha256": "2d72d4f7d3b4e1961961449e83882379ff6bfab935e032b641a0a15f35863d19"
+    },
+    {
+      "path": "dilution_grid_dense_cells.part-0002.csv.gz",
+      "sha256": "6797a90c36f858eb6bac9291c03ddcdf4a555c91174007289d4be09363f81114",
+      "bytes": 29312472,
+      "rows": 315883,
+      "uncompressed_bytes": 87059284,
+      "uncompressed_sha256": "2d2ec79c0d0859937c8b2b9bec2b4b932e15792ae2ce5192ddca5027848d1680"
+    },
+    {
+      "path": "dilution_grid_dense_cells.part-0003.csv.gz",
+      "sha256": "76489c346e0d54b6497a6df8c3ab547495633a4addb53d3eb40e8eec6f094515",
+      "bytes": 21530095,
+      "rows": 231801,
+      "uncompressed_bytes": 64000017,
+      "uncompressed_sha256": "5f560c6dd45a382a2a2340ed7b48f9ce45a15ab1f062c0a06c386e0ffb104f32"
+    }
+  ]
+}

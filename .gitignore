@@ -1,0 +1,18 @@
+# Build
+*.c
+*.so
+*.egg-info/
+build/
+dist/
+__pycache__/
+*.pyc
+.numba_cache/
+
+# Outputs
+runs/
+paper_figures/
+
+# OS and editors
+.DS_Store
+.vscode/
+.idea/

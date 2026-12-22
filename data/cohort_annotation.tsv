@@ -1,0 +1,98 @@
+biopsy	group	ms_status	tumor_location	pathology	figo_stage	loss	ihc_status_initial	rereview_outcome	benign	pole_variant	msh6_loss
+B01	MSS	mss	endometrial	carcinosarcoma	IA	none	pMMR		False	False	False
+B02	MSI-H	msi_h	endometrial	endometrioid_adenocarcinoma	nd	MLH1, PMS2	dMMR		False	False	False
+B03	MSS	mss	endometrial	carcinosarcoma	IA	none	pMMR		False	False	False
+B04	MSI-H	msi_h	endometrial	endometrioid_adenocarcinoma	IA	MLH1, PMS2	dMMR		False	False	False
+B05	MSS	nd	endometrial	serous_carcinoma	IA	nd	ND		False	False	False
+B06	MSI-H	msi_h	endometrial	endometrioid_adenocarcinoma	IA	MSH6	dMMR		False	False	True
+B07	MSS	nd	ovarian	serous_carcinoma	nd	nd	ND		False	False	False
+B08	MSI-H	msi_h	endometrial	endometrioid_adenocarcinoma	IIIC2	MLH1, PMS2	dMMR		False	False	False
+B09	MSS	nd	ovarian	benign	nd	nd	ND		True	False	False
+B10	MSS	mss	endometrial	endometrioid_adenocarcinoma	IA	none	pMMR	remained pMMR (POLE variant)	False	True	False
+B11	MSI-H	msi_h	endometrial	endometrioid_adenocarcinoma	IA	MLH1, PMS2	dMMR		False	False	False
+B12	MSS	mss	endometrial	endometrioid_adenocarcinoma	IA	none	pMMR		False	False	False
+B13	MSI-H	msi_h	endometrial	endometrioid_adenocarcinoma	IB	MLH1, PMS2	pMMR	reclassified dMMR (MLH1/PMS2 loss)	False	False	False
+B14	MSS	mss	endometrial	mixed_serous_and_endometrioid_carcinoma	IVB	none	pMMR		False	False	False
+B15	MSS	mss	endometrial	serous_carcinoma	IVB	none	pMMR		False	False	False
+B16	MSI-H	msi_h	endometrial	endometrioid_adenocarcinoma	IA	MLH1, PMS2	dMMR		False	False	False
+B17	MSS	mss	endometrial	serous_carcinoma	IVB	none	pMMR		False	False	False
+B18	MSS	nd	endometrial	benign	nd	nd	ND		True	False	False
+B19	MSI-H	msi_h	endometrial	endometrioid_adenocarcinoma	IA	MSH6	dMMR		False	False	True
+B20	MSS	nd	endometrial	adenosarcoma	IB	nd	ND		False	False	False
+B21	MSS	mss	endometrial	endometrioid_adenocarcinoma	IA	none	pMMR		False	False	False
+B22	MSS	mss	endometrial	endometrioid_adenocarcinoma	IA	none	pMMR		False	False	False
+B23	MSS	mss	endometrial	endometrioid_adenocarcinoma	IA	none	pMMR		False	False	False
+B24	MSS	nd	endometrial	endometrioid_adenocarcinoma	nd	nd	ND		False	False	False
+B25	MSS	nd	endometrial	serous_carcinoma	IIIC1	nd	ND		False	False	False
+B26	MSS	mss	endometrial	endometrioid_adenocarcinoma	IB	none	pMMR		False	False	False
+B27	MSS	nd	endometrial	low_grade_endometrial_stromal_sarcoma	IB	nd	ND		False	False	False
+B28	MSS	nd	endometrial	clear_cell_carcinoma	IIB	nd	ND		False	False	False
+B29	MSS	mss	endometrial	dedifferentiated_endometrial_carcinoma	IA	none	pMMR		False	False	False
+B30	MSS	mss	endometrial	endometrioid_adenocarcinoma	IA	none	pMMR		False	False	False
+B31	MSS	mss	endometrial	clear_cell_carcinoma	II	none	pMMR		False	False	False
+B32	MSS	nd	ovarian	serous_carcinoma	IIIA1i	nd	ND		False	False	False
+B33	MSS	nd	endometrial	serous_carcinoma	IA	nd	ND		False	False	False
+B34	MSS	mss	endometrial	serous_carcinoma	IIIC1	none	pMMR		False	True	False
+B35	MSI-H	msi_h	endometrial	endometrioid_adenocarcinoma	IA	MLH1, PMS2	dMMR		False	False	False
+B36	MSS	mss	endometrial	serous_carcinoma	IA	none	pMMR		False	False	False
+B37	MSS	mss	endometrial	serous_carcinoma	IA	none	pMMR		False	False	False
+B38	MSS	nd	ovarian	benign	nd	nd	ND		True	False	False
+B39	MSS	mss	endometrial	high_grade_endometrial_carcinoma_with_clear_cell_features	IIIC2	none	pMMR		False	False	False
+B40	MSS	mss	endometrial	serous_carcinoma	IIIC1	none	pMMR		False	False	False
+B41	MSS	nd	ovarian	benign	nd	nd	ND		True	False	False
+B42	MSS	mss	endometrial	serous_carcinoma	nd	none	pMMR		False	False	False
+B43	MSS	mss	endometrial	carcinosarcoma	IIIC	none	pMMR		False	False	False
+B44	MSS	mss	endometrial	serous_carcinoma	IA	none	pMMR		False	False	False
+B45	MSI-H	msi_h	endometrial	endometrioid_adenocarcinoma	IA	MLH1, PMS2	dMMR		False	False	False
+B46	MSS	mss	endometrial	high_grade_endometrial_carcinoma	IA	none	pMMR		False	False	False
+B47	MSS	nd	ovarian	mucinous_carcinoma	IVB	nd	ND		False	False	False
+B48	MSS	mss	ovarian	endometrioid_adenocarcinoma	IIB	none	pMMR		False	False	False
+B49	MSS	pending	ovarian	other	nd	pending	ND		False	False	False
+B50	MSI-H	msi_h	endometrial	endometrioid_adenocarcinoma	nd	MLH1, PMS2	dMMR		False	False	False
+B51	MSI-H	msi_h	endometrial	endometrioid_adenocarcinoma	IA	MLH1, PMS2	pMMR	reclassified dMMR (MLH1/PMS2 loss)	False	False	False
+B52	MSS	mss	ovarian	serous_carcinoma	nd	none	pMMR		False	False	False
+B53	MSS	mss	endometrial	clear_cell_carcinoma	IIIC1	none	pMMR		False	False	False
+B54	MSS	mss	endometrial	serous_carcinoma	IVB	none	pMMR		False	False	False
+B55	MSS	mss	endometrial	serous_carcinoma	IIIC1	none	pMMR		False	False	False
+B56	MSS	nd	ovarian	serous_carcinoma	IIIC	nd	ND		False	False	False
+B57	MSS	mss	endometrial	endometrioid_adenocarcinoma	nd	none	pMMR		False	False	False
+B58	MSS	mss	endometrial	endometrioid_adenocarcinoma	IA	none	pMMR		False	False	False
+B59	MSS	mss	endometrial	endometrioid_adenocarcinoma	IA	none	pMMR		False	False	False
+B60	MSI-H	msi_h	endometrial	endometrioid_adenocarcinoma	IA	MLH1, PMS2	dMMR		False	False	False
+B61	MSI-H	msi_h	endometrial	endometrioid_adenocarcinoma	IA	MLH1, PMS2	dMMR		False	False	False
+B62	MSS	nd	ovarian	serous_carcinoma	IIIC	nd	ND		False	False	False
+B63	MSS	mss	endometrial	endometrioid_adenocarcinoma	nd	none	pMMR		False	False	False
+B64	MSI-H	msi_h	endometrial	endometrioid_adenocarcinoma	IIIC1	MLH1, PMS2	dMMR		False	False	False
+B65	MSS	mss	endometrial	endometrioid_adenocarcinoma	IB	none	pMMR		False	False	False
+B66	MSS	nd	endometrial	serous_carcinoma	IA	nd	ND		False	False	False
+B67	MSS	mss	endometrial	clear_cell_carcinoma	nd	none	pMMR		False	False	False
+B68	MSS	mss	endometrial	clear_cell_carcinoma	IA	none	pMMR		False	False	False
+B69	MSS	pending	ovarian	serous_carcinoma	IIIA2	pending	ND		False	False	False
+B70	MSS	nd	endometrial	benign	nd	nd	ND		True	False	False
+B71	MSS	nd	endometrial	serous_carcinoma	IVB	nd	ND		False	False	False
+B72	MSI-H	msi_h	endometrial	endometrioid_adenocarcinoma	IB	MLH1, PMS2	dMMR		False	False	False
+B73	MSS	msi_h	endometrial	endometrioid_adenocarcinoma	IB	MLH1, PMS2	dMMR	remained dMMR (molecularly MSS)	False	False	False
+B74	MSS	mss	endometrial	clear_cell_carcinoma	IIIC1	none	pMMR		False	False	False
+B75	MSS	mss	endometrial	carcinosarcoma	II	none	pMMR		False	False	False
+B76	MSS	mss	endometrial	serous_carcinoma	IA	none	pMMR		False	False	False
+B77	MSS	mss	endometrial	serous_carcinoma	IIIA	none	pMMR		False	False	False
+B78	MSS	mss	endometrial	serous_carcinoma	nd	none	pMMR		False	False	False
+B79	MSS	mss	endometrial	serous_carcinoma	nd	none	pMMR		False	False	False
+B80	MSS	nd	ovarian	metastatic_high_grade_serous_carcinoma	IIIB	nd	ND		False	False	False
+B81	MSS	nd	ovarian	serous_carcinoma	IIIB	nd	ND		False	False	False
+B82	MSS	nd	endometrial	adenosarcoma	IB	nd	ND		False	False	False
+B83	MSS	nd	ovarian	serous_carcinoma	IVB	nd	ND		False	False	False
+B84	MSS	nd	ovarian	serous_carcinoma	nd	nd	ND		False	False	False
+B85	MSS	nd	ovarian	serous_carcinoma	nd	nd	ND		False	False	False
+B86	MSI-H	msi_h	endometrial	endometrioid_adenocarcinoma	IV	MLH1, PMS2	dMMR		False	False	False
+B87	MSS	mss	endometrial	mixed_serous_and_endometrioid_carcinoma	IIIC1	none	pMMR		False	False	False
+B88	MSS	mss	endometrial	clear_cell_carcinoma	nd	none	pMMR		False	False	False
+B89	MSS	nd	ovarian	mucinous_cystadenoma	nd	nd	ND		True	False	False
+B90	MSS	mss	endometrial	endometrioid_adenocarcinoma	IA	none	pMMR		False	False	False
+B91	MSS	mss	endometrial	serous_carcinoma	IIIC2	none	pMMR		False	False	False
+B92	MSS	nd	endometrial	adenosarcoma	IB	nd	ND		False	False	False
+B93	MSI-H	msi_h	endometrial	endometrioid_adenocarcinoma	IA	MLH1, PMS2	dMMR		False	False	False
+B94	MSS	mss	endometrial	serous_carcinoma	IB	none	pMMR		False	False	False
+B95	MSS	mss	endometrial	endometrioid_adenocarcinoma	IA	none	pMMR		False	False	False
+B96	MSI-H	msi_h	endometrial	dedifferentiated_endometrial_carcinoma	nd	MSH2	dMMR		False	False	False
+B97	MSS	mss	endometrial	endometrioid_adenocarcinoma	nd	none	pMMR		False	False	False

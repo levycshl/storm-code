@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "storm"
+version = "0.2.0"
+description = "STORM: Bayesian framework for joint inference of tumor fraction, tumor ploidy, and copy state changes at microsatellite loci"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy==2.3.5",
+    "pandas==2.3.3",
+    "scipy==1.16.3",
+    "numba==0.63.1",
+    "matplotlib==3.10.7",
+    "statsmodels==0.14.6",
+    "pysam==0.22.1",
+]
+
+[project.optional-dependencies]
+cython = ["cython==3.2.4"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
